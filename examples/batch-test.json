@@ -1,0 +1,28 @@
+{
+  "servers": [
+    {
+      "name": "Gmail Test",
+      "preset": "gmail",
+      "host": "smtp.gmail.com",
+      "port": 587,
+      "encryption": "starttls",
+      "username": "your-email@gmail.com",
+      "password": "your-app-password",
+      "from_addr": "your-email@gmail.com",
+      "to_addr": "test@example.com",
+      "subject": "[Test] Gmail Batch Test"
+    },
+    {
+      "name": "Outlook Test",
+      "preset": "outlook",
+      "host": "smtp-mail.outlook.com",
+      "port": 587,
+      "encryption": "starttls",
+      "username": "your-email@outlook.com",
+      "password": "your-password",
+      "from_addr": "your-email@outlook.com",
+      "to_addr": "test@example.com",
+      "subject": "[Test] Outlook Batch Test"
+    }
+  ]
+}

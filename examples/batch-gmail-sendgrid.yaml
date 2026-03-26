@@ -1,0 +1,35 @@
+# Example batch configuration for testing multiple SMTP servers
+# Usage: smtp-tester --batch examples/batch-gmail-sendgrid.yaml
+
+servers:
+  - name: "Gmail Production"
+    preset: gmail
+    host: smtp.gmail.com
+    port: 587
+    encryption: starttls
+    username: your-email@gmail.com
+    password: your-app-password
+    from_addr: your-email@gmail.com
+    to_addr: test@example.com
+    subject: "[Test] Gmail SMTP Check"
+
+  - name: "SendGrid API"
+    preset: sendgrid
+    host: smtp.sendgrid.net
+    port: 587
+    encryption: starttls
+    username: apikey
+    password: YOUR_SENDGRID_API_KEY
+    from_addr: verified-sender@yourdomain.com
+    to_addr: test@example.com
+    subject: "[Test] SendGrid SMTP Check"
+
+  - name: "Custom SMTP Server"
+    host: mail.yourdomain.com
+    port: 465
+    encryption: ssl
+    username: user@yourdomain.com
+    password: your-password
+    from_addr: user@yourdomain.com
+    to_addr: admin@yourdomain.com
+    subject: "[Test] Custom Server Check"
